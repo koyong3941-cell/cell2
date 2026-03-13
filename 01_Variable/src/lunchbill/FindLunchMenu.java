@@ -28,7 +28,7 @@
 			return personC;
 		}
 		public void setPersonC(int personC) {
-			this.personC = personC; //test
+			this.personC = personC;
 		}
 		
 		public double getFinalCalc() {
@@ -40,7 +40,7 @@
 			return floorCalc-DISCOUNT_AMOUNT;}
 			return floorCalc;}
 		
-		public OffsetDateTime getorderTime() {
+		public OffsetDateTime getorderTime() { //ordertime has been changed as OffsetDateTime.now
 			return orderTime;
 		}
 		
