@@ -1,0 +1,19 @@
+package com.kh.first; 
+
+
+public class MyFirstClass {
+	
+	private String A = "Test"; // private string 타입 선언
+
+public String getA() {
+	return A;
+}
+public void setA(String a) {
+	this.A = a;
+	System.out.println(a);
+
+}
+
+
+
+}

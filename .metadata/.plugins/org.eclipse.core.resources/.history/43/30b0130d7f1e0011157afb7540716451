@@ -1,0 +1,9 @@
+package proxy;
+
+String closet = "LongPants";
+String hangar = "ShortPants";
+
+
+public class variable {
+
+}

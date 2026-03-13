@@ -1,0 +1,16 @@
+package kh.com.constant;
+
+public class Variable { 
+	
+	
+		public static String closet1 = "LongPants";
+		String hangar = "ShortPants";
+		
+		
+	
+
+
+	
+	
+	
+}

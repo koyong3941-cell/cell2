@@ -1,0 +1,7 @@
+package kh.com.constant;
+
+public class Constant {
+	
+	System.out.println(7);
+
+}

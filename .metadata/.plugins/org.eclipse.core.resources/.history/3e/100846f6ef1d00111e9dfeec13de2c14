@@ -1,0 +1,26 @@
+package com.kh.first; 
+
+public class MyFirstClass {
+	
+	private String A = "default"; //외부데이터 제어
+	private int B = 100;
+
+
+		public String getA() { // A값 외부로 전달
+			return A;
+		}
+		public void setA(String a) { // A 값 내부로 전달
+			this.A = a;
+			/* System.out.println(a);*/ // 값 테스트
+		}
+		
+		public int getB() { // B값 외부로 전달
+			return B;
+		}
+		public void setB(int b) { // B값 내부로 전달
+			this.B = b;
+			/* System.out.println(b); */ // 값 테스트
+		}
+
+
+}

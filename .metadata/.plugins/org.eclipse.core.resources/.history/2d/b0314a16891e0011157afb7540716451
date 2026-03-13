@@ -1,0 +1,18 @@
+package proxy;
+
+public class run2 {
+	public static void main(String[] args) {
+		findlunchMenu m = new findlunchMenu;
+		
+		
+		String resultP =  "%s 주문 완료(VAT 포함)\n-----------------------------\n고객님의 주문 총금액은 %,.0f원입니다."
+				.formatted(findlunchMenu.food2,findlunchMenu.finalCalc);
+		
+		System.out.println(resultP);
+		
+	
+		
+		
+		
+	}
+}

@@ -1,0 +1,49 @@
+package proxy;
+
+public class findlunchMenu { // *public static > private으로 변경
+	
+	private String food = "default"; // 메뉴
+	private double foodP; // 가격
+	private int personC = 5; // 인원 수
+	private double vatP = 0.1; //부가가치세 계수
+	private double finalCalc;
+
+	
+	public String getFood() {
+		return food;
+	}
+	public void setFood(String food) {
+		this.food = food;
+	}
+	public double getFoodP() {
+		return foodP;
+	}
+	public void setFoodP(double foodP) {
+		this.foodP = foodP;
+	}
+	public int getPersonC() {
+		return personC;
+	}
+	public void setPersonC(int personC) {
+		this.personC = personC;
+	}
+	
+	public double getVatP() {
+		return vatP;
+	}
+	public void setVatP(double vatP) {
+		this.vatP = vatP;
+	}
+	
+	public double getFinalCalc() {
+		double priceCalc = foodP*personC;
+		double middleCalc = priceCalc+(priceCalc*vatP);
+		return finalCalc = (middleCalc/100)*100;
+	}
+	public void setFinalCalc(double finalCalc) {
+		this.finalCalc = finalCalc;
+	}
+	
+
+	
+}

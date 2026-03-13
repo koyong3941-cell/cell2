@@ -1,0 +1,49 @@
+	package proxy;
+	
+	public class FindlunchMenu { // *public static > Change as private
+		
+		private String foodProduct = "default"; // food name
+		private double foodP; // foodPrice for calCulate Logic
+		private int personC = 5; // personal count for calCulate Logic
+		private double vatP = 0.1; //VAT tax coefficient
+	
+		
+		public String getFood() {
+			return foodProduct;
+		}
+		public void setFood(String food) {
+			this.foodProduct = food;
+		}
+		public double getFoodP() {
+			return foodP;
+		}
+		public void setFoodP(double foodP) {
+			this.foodP = foodP;
+		}
+		public int getPersonC() {
+			return personC;
+		}
+		public void setPersonC(int personC) {
+			this.personC = personC;
+		}
+		
+		public double getVatP() {
+			return vatP;
+		}
+		public void setVatP(double vatP) {
+			this.vatP = vatP;
+		}
+		
+		public double getFinalCalc() {
+	
+			double priceCalc = foodP*personC;
+			double middleCalc = priceCalc+(priceCalc*vatP); // VAT calculation of middle level
+			double floorCalc = Math.floor(middleCalc/10)*10; // 10원 절삭
+			if (floorCalc >= 40000) { // 3000P 할인 계산 로직 
+			return floorCalc-3000;}
+			return floorCalc;
+		}	
+		
+	
+		
+	}

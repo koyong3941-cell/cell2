@@ -1,0 +1,19 @@
+package com.kh.first;
+
+public class OOP {
+	
+	public static void main(String[] args) {
+		
+		MyFirstClass obj1 = new MyFirstClass(); //객체 생성
+		
+		 System.out.println(obj1.getA()); //초기값 확인 : default
+		 System.out.println(obj1.getB()); //초기값 확인 : default
+		 
+		 obj1.setA("test2"); // 데이터 수정(객체)
+		 obj1.setA("test3");
+		 obj1.setB(15);
+		
+	}
+	
+
+}

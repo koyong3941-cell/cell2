@@ -1,0 +1,18 @@
+package proxy;
+
+public class findlunchMenu { // *public static > private으로 변경
+	private String food = "default"; // 메뉴
+
+	
+	private double foodP = 4990; // 가격
+
+	
+	
+	private int personC = 5; // 인원 수
+
+	private double priceCalc = food2P*personC; // 음식가격*인원 수
+	private double vatP = 0.1; //부가가치세 계수
+	private double middlecalc = priceCalc + priceCalc*vatP; // 부가가치세 총합 중간계산
+	private double finalCalc = Math.floor(middlecalc/10)*10; // 10원 단위 절삭 최종계산
+	
+}

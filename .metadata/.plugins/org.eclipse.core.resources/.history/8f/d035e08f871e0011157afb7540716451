@@ -1,0 +1,30 @@
+package proxy;
+
+public class findlunchMenu {
+	public static String food1 = "트리플치즈버거"; // 메뉴
+	public static String food2 = "트리플치즈버거세트";
+	public static String food3 = "치킨버거";
+	
+	
+	public static double food1P = 5000; // 가격
+	public static double food2P = 7900;
+	public static double food3P = 5000;
+	
+	
+	public static int personC = 5; // 인원 수
+	
+	
+	public static double priceCalc = food2P*personC; // 음식가격*인원 수
+	public static double vatP = 0.1; //부가가치세 계수
+	public static double middlecalc = priceCalc + priceCalc*vatP; // 소수 단위 절삭
+	public static double finalCalc = Math.floor(middlecalc);
+	
+	
+	
+	
+	
+	
+	
+	
+
+}

@@ -1,0 +1,19 @@
+package com.kh.first; 
+
+
+public class MyFirstClass {
+	
+	private String A = "Test"; //외부데이터 제어
+
+public String getA() { 
+	return A;
+}
+public void setA(String a) {
+	this.A = a;
+	System.out.println(a);
+
+}
+
+
+
+}

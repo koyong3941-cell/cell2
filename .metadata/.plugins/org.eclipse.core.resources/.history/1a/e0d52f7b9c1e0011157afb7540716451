@@ -1,0 +1,20 @@
+package proxy;
+
+public class BooleanTest {
+	
+	public static void booleanTestMethod{
+		
+	
+	
+	boolean isTrue;
+	
+	isTrue = true;
+	
+	}
+	
+	public static void main(String[] args) {
+		
+		System.out.println();
+		
+	}
+}

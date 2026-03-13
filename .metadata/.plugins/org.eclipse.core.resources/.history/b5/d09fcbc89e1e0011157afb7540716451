@@ -1,0 +1,32 @@
+package proxy;
+
+public class Application {
+	public static void stringTyper(){
+		FindlunchMenu m1 = new FindlunchMenu();
+
+		
+		m1.setFood("트리플치즈버거세트"); //Object setup
+		m1.setFoodP(7990);
+		m1.setPersonC(5);
+	
+		
+		
+		if (m1.getFinalCalc() >= 40000) {
+				String resultP1 =  "%s 주문 완료(VAT 포함)\n-----------------------------\n고객님의 주문 총금액은 %,.0f원입니다. *40000원 이상 추가 구매 고객이시므로 프로모션 할인이 제공됩니다."
+				.formatted(m1.getFood(),m1.getFinalCalc());
+		
+		System.out.println(resultP1);}
+		
+		else {String resultP2 =  "%s 주문 완료(VAT 포함)\n-----------------------------\n고객님의 주문 총금액은 %,.0f원입니다.*40000원 이상 구매 시 프로모션 할인 제공"
+				.formatted(m1.getFood(),m1.getFinalCalc());
+		
+		System.out.println(resultP2);}
+		}
+		
+		public static void main(String[] args) { 
+			stringTyper(); //String exhibit Execution point
+		}
+			
+		
+	
+}

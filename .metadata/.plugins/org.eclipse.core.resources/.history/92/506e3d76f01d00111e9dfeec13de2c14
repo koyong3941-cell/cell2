@@ -1,0 +1,32 @@
+	package com.kh.first;
+	
+	public class OOP {
+		
+		public static void food() {
+			
+			MyFirstClass obj1 = new MyFirstClass(); //객체 생성
+			MyFirstClass obj2 = new MyFirstClass();
+			
+			/* System.out.println(obj1.getA()); //초기값 확인 : default
+			 System.out.println(obj1.getB()); //초기값 확인 : 100 */
+			 
+			 obj1.setA("카스타드"); // 데이터 수정(객체) > 실제론 DB에서 받아서 틀만 채움
+			 obj1.setB(1500); // 데이터 수정(객체) > 실제론 DB에서 받아서 틀만 채움
+			 
+			 obj2.setA("초코파이"); 
+			 obj2.setB(900);  
+			 
+			 System.out.println("과자명 " + obj1.getA() + ", " +  obj1.getB()+ " 원");
+			 System.out.println("과자명 " + obj2.getA() + ", " +  obj2.getB()+ " 원");
+			 
+			 
+			 String result = "과자명 %s +  %d+원".formatted(obj1.getA(), obj1.getB()s);
+			 System.out.println(result);
+		}
+		
+			public static void main(String[] args) {
+				food();
+			}
+		
+	
+	}
