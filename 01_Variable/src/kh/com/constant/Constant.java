@@ -8,7 +8,7 @@ public class Constant {
 		int integerNum = 5;
 		
 		
-
+	// git 1
 	
 	System.out.println((int)doubleNum); // 명시적 변환
 	

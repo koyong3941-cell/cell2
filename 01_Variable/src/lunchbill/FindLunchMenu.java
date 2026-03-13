@@ -28,7 +28,7 @@
 			return personC;
 		}
 		public void setPersonC(int personC) {
-			this.personC = personC;
+			this.personC = personC; //test
 		}
 		
 		public double getFinalCalc() {
