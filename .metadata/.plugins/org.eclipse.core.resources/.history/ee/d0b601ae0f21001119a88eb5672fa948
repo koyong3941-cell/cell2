@@ -1,0 +1,62 @@
+package kh.com.constant;
+
+import java.util.Scanner;
+
+
+public class Operator {
+
+/* public static int numB = 1;
+	
+	
+public static void forOperator() {	
+	
+	
+	for(int i = 0; i<25; i++) {		
+		System.out.println(numB++);
+	}
+}
+
+public static void main(String[] args) {
+	forOperator();
+	
+} */
+public static void Test() {
+	
+
+	
+// 1. 사용자에게 1개의 정수값을 입력 받음
+// 2. 입력한 정수 값이 0보다 크면서 짝수인지 연산
+	
+
+	Scanner sc = new Scanner(System.in);
+	
+	//1.
+	System.out.println("정수값을 입력해 주세요.: ");
+	
+	int number = sc.nextInt();
+	sc.nextLine();
+	
+	System.out.println("정수값 2를 입력해 주세요: ");
+	
+	int number2 = sc.nextInt();
+	sc.nextLine();
+	
+	System.out.println(number>number2);
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+}
+public static void main(String[] args) {
+	Test();
+	
+	
+}
+
+}
