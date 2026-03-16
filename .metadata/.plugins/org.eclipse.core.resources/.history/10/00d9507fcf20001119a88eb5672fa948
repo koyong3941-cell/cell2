@@ -1,0 +1,16 @@
+package lunchbill;
+
+public class Inputobj {
+	public static void Typer() {
+		InputKeyboard Type = new InputKeyboard();
+		
+		Type.getInputKeyboard();
+		
+		
+		
+		
+		
+		
+		
+	}
+}

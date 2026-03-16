@@ -1,0 +1,35 @@
+package kh.com.constant;
+
+public class Operator {
+
+/* public static int numB = 1;
+	
+	
+public static void forOperator() {	
+	
+	
+	for(int i = 0; i<25; i++) {		
+		System.out.println(numB++);
+	}
+}
+
+public static void main(String[] args) {
+	forOperator();
+	
+} */
+public static void Test() {
+	
+
+	
+	
+int numA = 1;
+int numB = 2;
+
+}
+public static void main(String[] args) {
+	Test();
+	
+	
+}
+
+}

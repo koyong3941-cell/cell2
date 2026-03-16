@@ -1,0 +1,21 @@
+	package lunchbill;
+	
+	import java.util.Scanner;
+	
+	public class Inputobj {	
+		
+			public static void inputMark(){
+				
+			
+			Scanner in = new Scanner(System.in);
+			
+			String type = in.next();
+			
+			System.out.println("피자 메뉴:");
+			
+			
+			}
+			
+			
+		
+	}

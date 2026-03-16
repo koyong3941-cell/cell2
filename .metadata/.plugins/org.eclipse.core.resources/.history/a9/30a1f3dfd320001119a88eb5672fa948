@@ -1,0 +1,25 @@
+		package lunchbill;
+		
+		import java.util.Scanner;
+		
+		public class Inputobj {	
+			
+				public static FindLunchMenu inputMark() {
+					
+			        Scanner in = new Scanner(System.in);
+			        FindLunchMenu  keyObj = new FindLunchMenu();
+			        
+			        System.out.print("원하시는 메뉴를 입력하세요: ");
+			        
+				        String text = in.next();
+				        keyObj.setInPutValue(text);	
+
+			        System.out.println("입력하신 맥도날드 메뉴: " + text);
+			        
+			        return keyObj;
+				
+				}
+				
+				
+			
+		}

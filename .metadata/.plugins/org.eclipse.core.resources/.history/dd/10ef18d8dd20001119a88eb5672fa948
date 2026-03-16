@@ -1,0 +1,24 @@
+package kh.com;
+
+public class Casting {
+	
+	public static void numcasting() {
+	// Type Casting 자료형 변환 중요
+	
+	// *자료형을 바꾸는 개념
+	
+	int numint = 1;
+	double numdouble = 1.0;
+	
+	System.out.println((int)numdouble);
+	}
+	
+	public static void main(String[] args) {
+		
+		numcasting();
+		
+	}
+	
+}
+
+

@@ -1,0 +1,18 @@
+package lunchbill;
+
+import java.util.Scanner;
+
+public class Inputobj {
+	public static void Typer() {
+		InputKeyboard in = new InputKeyboard(System.in);
+		
+		in.next();
+		
+		System.out.println("피자 메뉴:");
+		
+		
+		
+		
+		
+	}
+}

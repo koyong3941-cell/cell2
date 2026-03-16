@@ -1,0 +1,17 @@
+package lunchbill;
+
+import java.util.ArrayList;
+
+public class Menulist {  //Managing for OOP Menulist, Product price
+	public static void main(String[] args) {
+	
+	ArrayList<String> menus = new ArrayList<>();
+	
+		menus.add("빅맥");
+		menus.add("빅맥");
+		menus.add("빅맥");
+		
+		System.out.println(list.get(0));
+		
+	}
+}
