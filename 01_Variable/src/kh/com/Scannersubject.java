@@ -13,7 +13,7 @@
 					        
 						    int studentsCounts = sc.nextInt();
 						    sc.nextLine();
-						        
+						      
 						    System.out.print("사탕 수 ※ 학생에게 나눠 줄 사탕 수를 입력해주세요: "); 
 						        
 						    int candyCounts = sc.nextInt();
