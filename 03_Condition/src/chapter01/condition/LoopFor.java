@@ -17,17 +17,13 @@ public class LoopFor {
 				  이때, 보편적으로 증감연산자를 사용
 */		
 
-		int i;
-		for(i = 1; i <= 10; i++) {
-		/* System.out.println("테스트"+ (i) + "회"); */
-			 }
-			System.out.println(i - 1 + "회 반복 완료");	
+		
 	}
+		int width = 7;
 		int height = 5;
+		int maxBlank =3;
 		public void drawinTriangle() {
-			for(int i2 = 1; i2 <=height; i2 ++) {System.out.println(' '); // 공백
-				for(int i3 =1; i3 <= (height-1); i3++) {System.out.println('*');} // 별
-			}
+			for(int i2 = 1; i2 <=height; i2 ++) {};
 			
 			
 			

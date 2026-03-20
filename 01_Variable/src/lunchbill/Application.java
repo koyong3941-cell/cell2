@@ -19,7 +19,7 @@ public class Application {
 				        
 				    	int text2 = sc.nextInt();
 				    	sc.nextLine();
-				        	
+				        		
 							keyObj.setInPutValue(text);	
 							keyObj.setFoodOrderCount(text2);
 			
