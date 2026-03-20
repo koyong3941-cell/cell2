@@ -47,10 +47,15 @@ public void method1() {
 	
 	Scanner sc = new Scanner(System.in);
 	 /*//epoch time으로 랜덤화 및 뽑기
-		long epochTime = System.currentTimeMillis();
-		String valChk = String.valueOf(epochTime); // String으로 변경
-		int numFstChk = Character.getNumericValue(valChk.charAt(11)); // charAt 메서드 이용 String화된 문자 추출 및 다시 숫자화
-		int numSecChk = Character.getNumericValue(valChk.charAt(12));
+		long epochTime = System.currentTimeMillis(); // 에폭 타임
+		String valChk = String.valueOf(epochTime); // String으로 변경 
+		int numFstChk = Character.getNumericValue(valChk.charAt(11)); // charAt 메서드 이용 String화된 문자 추출 및 다시 숫자화(첫번째 접두사 생성)
+		int numSecChk = Character.getNumericValue(valChk.charAt(12)); // charAt 메서드 이용 String화된 문자 추출 및 다시 숫자화(둘째 접두사 생성)
+		
+		long epochTime = System.currentTimeMillis(); // 에폭 타임
+		String valChk = String.valueOf(epochTime); // String으로 변경 
+		int numFstChk = Character.getNumericValue(valChk.charAt(11)); // charAt 메서드 이용 String화된 문자 추출 및 다시 숫자화(첫번째 접두사 생성)
+		int numSecChk = Character.getNumericValue(valChk.charAt(12)); // charAt 메서드 이용 String화된 문자 추출 및 다시 숫자화(둘째 접두사 생성)
 	
 		System.out.println("당신의 동물을 뽑아드립니다.");
 		System.out.println("아무키를 입력하세요");
