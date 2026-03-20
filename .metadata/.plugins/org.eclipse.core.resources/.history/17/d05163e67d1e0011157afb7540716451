@@ -1,7 +1,0 @@
-package kh.com.constant;
-
-public class Variable { 
-	
-	//변수 : Memory에 값을 저장하기 위한 공간
-
-}

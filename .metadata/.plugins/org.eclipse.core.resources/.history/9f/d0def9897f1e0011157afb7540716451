@@ -1,9 +1,0 @@
-package proxy;
-
-public class variable {
-	
-	public String closet1 = "LongPants";
-	public String hangar1 = "ShortPants";
-	
-
-}

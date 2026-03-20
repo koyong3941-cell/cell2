@@ -26,7 +26,6 @@ public class AutoSellingMachine {
 	 * ex (int price) 매개변수를 설정해야함.
 	 * 인스턴스 변수(Heap) 과 매개변수(Stack)을 this.blah = blah;로 변경(this.blah = blah;를 blah 내용을 객체 내부의 진짜 창고(this.blah)로 옮긴다.
 	 * 하나의 메서드는 하나의 기능만을 수행해야 한다.(SRP: 단일 책임 원칙)
-	 * 
 	 * public(클래스 밖에서도 공유한다) void(클래스 밖에서 set만하기 때문에 반환이 필요 X)
 	 * 인스턴스 변수(Heap) 과 매개변수(Stack)을 this.blah = blah;로 변경(this.blah = blah; > blah 내용을 객체 내부의 진짜 창고(this.blah)로 옮긴다.
 	 
