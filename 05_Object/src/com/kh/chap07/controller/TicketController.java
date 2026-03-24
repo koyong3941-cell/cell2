@@ -8,11 +8,9 @@ private TicketService ts = new TicketService();
 	
 	public int saveTicket(Ticket ticket) {
 
-		
 			return ts.saveTicket(ticket);	
 	
-	// 성공 실패여부 출력
-		
+	// 성공 실패여부 출력	
 	}
 	
 	public Ticket printTicket() {
@@ -20,6 +18,9 @@ private TicketService ts = new TicketService();
 		return ticket;
 	
 }
-	
+	public Ticket[] findAll() {
+		Ticket[] tickets = ts.findAll();
+		return tickets;
+	}
 	
 }
