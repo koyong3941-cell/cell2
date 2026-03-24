@@ -1,5 +1,0 @@
-package lunchbill;
-
-public class Generic<T> {
-
-}

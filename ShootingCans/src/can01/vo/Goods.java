@@ -1,0 +1,33 @@
+package can01.vo;
+
+public class Goods {
+	// 품명, 가격, 재고 수량, 할인여부
+	private String goodsName; // 상품 이름
+	private int goodsPrice;  // 가격
+	private int goodsLeftCount; // 재고
+	private int goodsPurchaseCount; // 구매 개수
+	private String goodsSaleStatus; // 미사용 할인	
+	private static final double DISCOUT_RATIO = 0.1; // 미사용 할인 계수
+	
+	public Goods() {
+	}
+	
+	public Goods(String goodsName, int goodsPrice, int goodsLeftCount) {
+		this.goodsName = goodsName;
+		this.goodsPrice = goodsPrice;
+		this.goodsLeftCount = goodsLeftCount;
+	}
+	
+	
+	public String finalInfo() {
+		int currentGoodsCount = goodsLeftCount-goodsPurchaseCount;
+		if (goodsPurchaseCount > goodsLeftCount) {return "주문하신 상품(%s)의 수량보다 재고가 적어 구매가 취소되었습니다.남은 재고는 %d개 입니다."
+				.formatted(goodsName, goodsLeftCount);} // 주문 숫자 > 재고 방어 로직
+		else {return "상품(%s)의 주문 수량은 %d개 이며 개당 가격은 %d으로, 총 구매가는 %d입니다.\n 구매 후 상품의 남은 개수는 %d개 입니다."
+				.formatted(goodsName, goodsPurchaseCount, goodsPrice, /*finalPurchasePrice,// 미사용 변수*/ currentGoodsCount);
+				}
+	}
+	
+	
+	
+}

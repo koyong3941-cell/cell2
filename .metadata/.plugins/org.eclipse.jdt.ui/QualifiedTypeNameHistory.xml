@@ -6,4 +6,7 @@
     <fullyQualifiedTypeName name="chapter01.condition.Switch"/>
     <fullyQualifiedTypeName name="chapter01.condition.Humanfinder"/>
     <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="java.time.OffsetDateTime"/>
+    <fullyQualifiedTypeName name="com.kh.chap04.view.FieldView"/>
+    <fullyQualifiedTypeName name="com.kh.chap05.model.vo.Member"/>
 </qualifiedTypeNameHistroy>

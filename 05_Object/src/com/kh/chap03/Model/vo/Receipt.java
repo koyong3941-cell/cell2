@@ -9,6 +9,8 @@ public class Receipt {
 	private int price;
 	private String payment;
 	private String storeName;
+	public OffsetDateTime date = OffsetDateTime.now();
+	
 	public int getPrice() {
 		return price;
 	}
@@ -26,6 +28,12 @@ public class Receipt {
 	}
 	public void setStoreName(String storeName) {
 		this.storeName = storeName;
+	}
+	public OffsetDateTime getDate() {
+		return date;
+	}
+	public void setDate(String date2) {
+		this.date = date2;
 	}
 	
 
