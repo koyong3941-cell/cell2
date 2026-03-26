@@ -9,4 +9,7 @@
     <fullyQualifiedTypeName name="java.time.OffsetDateTime"/>
     <fullyQualifiedTypeName name="com.kh.chap04.view.FieldView"/>
     <fullyQualifiedTypeName name="com.kh.chap05.model.vo.Member"/>
+    <fullyQualifiedTypeName name="com.kh.chapter03.model.vo.MainChef"/>
+    <fullyQualifiedTypeName name="com.kh.chapter03.model.vo.SaladChef"/>
+    <fullyQualifiedTypeName name="com.kh.chapter03.model.vo.Chef"/>
 </qualifiedTypeNameHistroy>

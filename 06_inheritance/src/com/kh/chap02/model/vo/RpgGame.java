@@ -21,7 +21,7 @@ public class RpgGame extends Game {
 	}
 	
 	public String info(){
-		return super.info() + ", 최대 레벨" + maxLevel;
+		return super.object();
 	} // 메서드 상속 후 재정의 시 자식의 표출 우선 순위가 높음
 
 
