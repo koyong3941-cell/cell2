@@ -2,6 +2,7 @@ package can01.view;
 
 import java.util.Scanner;
 
+import can01.control.VendingMachineControl;
 import can01.vo.Goods;
 
 public class VendingMachienView {
@@ -9,7 +10,7 @@ public class VendingMachienView {
 	
 
 	// 배열 정보를 파라미터화(*기존 콘트롤에서 Goods[] inventory = vs.getVendingMachineInventory();로 가져온 정보를 파라미터화 해 던져줌)
-	public void mainMenu(Goods[] inventory) {
+	public void mainMenu(Goods[] inventory) { // TBD리펙터링 : 케이스문으로 묶고 for로 array별 품목 솎아내고 getinfo로 처리?
 		System.out.print("상품을 골라 주세용 : "+"\n");
 		for (int i = 0; i <=8; i++) {System.out.println((i+1)+" "+ inventory[i].getGoodsName());}
 		int transit1 = sc.nextInt();
@@ -41,12 +42,9 @@ public class VendingMachienView {
 
 	public void saveMenu() {
 		
-		String goodsName = sc.next();
-		System.out.print("" + goodsName);
-		String goodsPrice = sc.next();
-		System.out.print("" + goodsPrice);
-		Goods saveGoods = new Goods(goodsName, goodsPrice);	 
-		System.out.print(saveGoods.finalInfo());
+	
+	
+		System.out.print();
 	}
 	
 
