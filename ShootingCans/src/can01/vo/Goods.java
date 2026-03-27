@@ -26,37 +26,29 @@ public class Goods {
 				else {return "상품(%s)의 주문 수량은 %d개 이며 개당 가격은 %d으로, 총 구매가는 %d입니다.\n 구매 후 상품의 남은 개수는 %d개 입니다."
 						.formatted(goodsName, goodsPurchaseCount, goodsPrice, goodsFinalPrice, currentGoodsCount);
 						}
-		
 	}
 
 			public String getGoodsName() {
 				return goodsName;
 			}
-
 			public void setGoodsName(String goodsName) {
 				this.goodsName = goodsName;
 			}
-
 			public int getGoodsPrice() {
 				return goodsPrice;
 			}
-
 			public void setGoodsPrice(int goodsPrice) {
 				this.goodsPrice = goodsPrice;
 			}
-
 			public int getGoodsLeftCount() {
 				return goodsLeftCount;
 			}
-
 			public void setGoodsLeftCount(int goodsLeftCount) {
 				this.goodsLeftCount = goodsLeftCount;
 			}
-
 			public int getGoodsPurchaseCount() {
 				return goodsPurchaseCount;
 			}
-
 			public void setGoodsPurchaseCount(int goodsPurchaseCount) {
 				this.goodsPurchaseCount = goodsPurchaseCount;
 			}

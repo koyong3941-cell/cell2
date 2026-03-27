@@ -5,7 +5,6 @@ import java.util.Scanner;
 import can01.vo.Goods;
 
 public class VendingMachienView {
-	Goods goods = new Goods();
 	Scanner sc = new Scanner(System.in);
 	
 
@@ -17,10 +16,9 @@ public class VendingMachienView {
 		sc.nextLine();
 		
 		if (transit1 > 9 || transit1 <= 0) {System.out.println("지정된 번호에 맞게 데이터를 입력해주세요."); return;}
-		
 		Goods selectedGoods = inventory[transit1 - 1];
-		
-		if(selectedGoods!=null) {System.out.println(selectedGoods.getGoodsName());}
+		if(selectedGoods!=null) {System.out.println("품목: "+selectedGoods.getGoodsName()+" 가격: "+selectedGoods.getGoodsPrice()+
+				" 남은재고: "+selectedGoods.getGoodsLeftCount());}
 		
 		
 		/*
@@ -43,8 +41,12 @@ public class VendingMachienView {
 
 	public void saveMenu() {
 		
-	
-		
+		String goodsName = sc.next();
+		System.out.print("" + goodsName);
+		String goodsPrice = sc.next();
+		System.out.print("" + goodsPrice);
+		Goods saveGoods = new Goods(goodsName, goodsPrice);	 
+		System.out.print(saveGoods.finalInfo());
 	}
 	
 

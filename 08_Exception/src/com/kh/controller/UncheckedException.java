@@ -87,14 +87,20 @@ try {
 		int size = sc.nextInt();
 		int[] arr = new int[size];
 		System.out.println(arr[100]);
-} catch(RuntimeException e){
-	System.out.println("제대로 된 걸 입력해주세요");
-	
-}
-finally {		sc.close();
-}
-}
+} catch(ArrayIndexOutOfBoundsException e)
+{System.out.println("제대로 된 걸 입력해주세요");}
+
+
+catch(RuntimeException e){
+	e.printStackTrace();
+
+	System.out.println("제대로 된 걸 입력해주세요");}
+	finally {		sc.close();
 	}
+}
+
+}
+	
 	
 	
 

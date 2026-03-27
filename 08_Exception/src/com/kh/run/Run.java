@@ -1,5 +1,6 @@
 package com.kh.run;
 
+import com.kh.controller.CheckedException;
 import com.kh.controller.UncheckedException;
 
 public class Run {
@@ -15,10 +16,12 @@ public class Run {
 		// 예외: 시스템 에러를 제외한 나머지 컴파일, 런타임, 로지컬 에러와 같이 비교적 덜 심각한 애들 그 중에서도 런타임 에러를 의미함.
 		// 에러가 발생 시 프로그램이 종료되지 않게 끔 처리 > 예외처리가 필요함
 		UncheckedException uke = new UncheckedException();
-		
+		CheckedException chke = new CheckedException();
 		// uke.divZero();
 		// uke.multiCatch();
 		uke.orderByCatch();
+		
+		chke.readString(); 
 	}
 
 }
