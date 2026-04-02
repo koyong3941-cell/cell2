@@ -7,8 +7,8 @@ private OffsetDateTime expireDate = OffsetDateTime.now().plusDays(60); // 현재
 
 public FreshFood() {}
 
-public FreshFood(String goodsName, int goodsPrice, int goodsLeftCount, OffsetDateTime expireDate) {
-	super(goodsName, goodsPrice, goodsLeftCount);
+public FreshFood(String category, String goodsName, int goodsPrice, int goodsLeftCount, OffsetDateTime expireDate) {
+	super(category, goodsName, goodsPrice, goodsLeftCount);
 	this.expireDate = expireDate; 	
 }
 	

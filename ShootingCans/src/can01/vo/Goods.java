@@ -6,13 +6,15 @@ public class Goods {
 	private int goodsPrice;  // 가격
 	private int goodsLeftCount; // 재고
 	private int goodsPurchaseCount; // 구매 개수
+	private String category;
 	private String goodsSaleStatus; // 미사용 할인	
 	private static final double DISCOUT_RATIO = 0.1; // 미사용 할인 계수
 	
 	public Goods() {
 	}
 	
-	public Goods(String goodsName, int goodsPrice, int goodsLeftCount) {
+	public Goods(String category, String goodsName, int goodsPrice, int goodsLeftCount) {
+		this.category = category;
 		this.goodsName = goodsName;
 		this.goodsPrice = goodsPrice;
 		this.goodsLeftCount = goodsLeftCount;
@@ -23,11 +25,17 @@ public class Goods {
 				int goodsFinalPrice = goodsPrice*goodsPurchaseCount;
 				if (goodsPurchaseCount > goodsLeftCount) {return "주문하신 상품(%s)의 수량보다 재고가 적어 구매가 취소되었습니다.남은 재고는 %d개 입니다."
 						.formatted(goodsName, goodsLeftCount);} // 주문 숫자 > 재고 방어 로직
-				else {return "상품(%s)의 주문 수량은 %d개 이며 개당 가격은 %d으로, 총 구매가는 %d입니다.\n 구매 후 상품의 남은 개수는 %d개 입니다."
+				else {return "상품(%s)의 주문 수량은 %d개 이며 개당 가격은 %,d원으로, 총 구매가는 %,d원입니다.\n 구매 후 상품의 남은 개수는 %d개 입니다."
 						.formatted(goodsName, goodsPurchaseCount, goodsPrice, goodsFinalPrice, currentGoodsCount);
 						}
 	}
 
+			public String getCategory() {
+				return category;
+			}
+			public void setCategory(String category) {
+				this.category = category;
+			}
 			public String getGoodsName() {
 				return goodsName;
 			}

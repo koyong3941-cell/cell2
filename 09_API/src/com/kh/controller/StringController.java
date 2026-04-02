@@ -1,5 +1,9 @@
 package com.kh.controller;
 
+import java.util.Arrays;
+import java.util.NoSuchElementException;
+import java.util.StringTokenizer;
+
 public class StringController {
 	// String 클래스 > 불변(변하지 않음을 의미)
 	public void method1() {
@@ -104,8 +108,36 @@ public void method5() {
 		System.out.println(files[i].substring(0,files[i].lastIndexOf(".")));
 	}
 	
+	String replaceStr = "KH 아카데미";
+	System.out.println(replaceStr.replace("KH", "더조은")); // ( 바꿀 문자, 치환할 문자 )
+	
+	String StrUpper = "kh 아카데미";
+	System.out.println(StrUpper.toUpperCase());
+	
+	String StrLower = "abcdefg";
+	System.out.println(StrLower.toLowerCase());
 	
 	
+	
+	String randStr = "갈비, 갈비찜, 곽만근 얼큰 갈비탕";
+	String[] galbi = randStr.split(",");
+	
+	System.out.println(Arrays.toString(galbi));
+	String randStr2 = "21, 44, 54, 65"	;
+	
+	StringTokenizer token = new StringTokenizer(randStr, ",");
+	System.out.println(token.nextToken());
+	System.out.println(token.nextToken());
+	System.out.println(token.nextToken());
+	System.out.println(token.nextToken());
+	System.out.println(token.nextToken());
+	
+	
+	while(token.hasMoreTokens()){
+	
+		System.out.println(token.nextToken());
+
+	}
 }
 
 
