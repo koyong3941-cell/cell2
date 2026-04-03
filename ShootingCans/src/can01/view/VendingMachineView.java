@@ -57,24 +57,16 @@ public class VendingMachineView {
 		}
 
 		System.out.print("※상품을 골라주세요: ");
-		int menuNo = sc.nextInt();
-		int purchaseSyncro = 0;
-
-		switch (menuNo) {
-		case 1 -> purchaseSyncro = 0 + (menuNo - 1); // 일반 0~2
-		case 2 -> purchaseSyncro = 3 + (menuNo - 1); // 신선 3~5
-		case 3 -> purchaseSyncro = 6 + (menuNo - 1); // 기타 6~8
-		default -> {
-			System.out.println("잘못된 요청입니다.");
-			return;
-		}
+		int menuNo =0;
+	
+		for(int i =0; i<=menuNo; i++){menuNo = sc.nextInt();
 		}
 
 		System.out.print("구매할 개수를 입력해 주세요: ");
 		int purchaseAmount = sc.nextInt();
 		sc.nextLine();
 
-		Goods selectedItem = inventory.get(purchaseSyncro);
+		Goods selectedItem = inventory.get(menuNo);
 		selectedItem.setGoodsPurchaseCount(purchaseAmount);
 
 		System.out.println(selectedItem.finalInfo());
