@@ -7,8 +7,6 @@ public class Goods {
 	private int goodsLeftCount; // 재고
 	private int goodsPurchaseCount; // 구매 개수
 	private String category;
-	private String goodsSaleStatus; // 미사용 할인	
-	private static final double DISCOUT_RATIO = 0.1; // 미사용 할인 계수
 	
 	public Goods() {
 	}
