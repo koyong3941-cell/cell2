@@ -32,13 +32,13 @@ public class VendingMachineView {
 			}
 		}
 		case 2 -> {
-			for (int i = (int) goodsNum; i < (goodsNum + freshNum); i++) {
-				System.out.println(i + ".상품명: " + inventory.get(i).getGoodsName());
+			for (int i = (int) goodsNum , b = 1; i < (goodsNum + freshNum); i++, b++) {
+				System.out.println(b + ".상품명: " + inventory.get(i).getGoodsName());
 			}
 		}
 		case 3 -> {
-			for (int i = (int) freshNum + (int) goodsNum; i < (goodsNum + freshNum + houseGoodsNum); i++) {
-				System.out.println(i + ".상품명: " + inventory.get(i).getGoodsName());
+			for (int i = (int) freshNum + (int) goodsNum, b = 1; i < (goodsNum + freshNum + houseGoodsNum); i++, b++) {
+				System.out.println(b + ".상품명: " + inventory.get(i).getGoodsName());
 			}
 		}
 		case 4 -> {
@@ -60,7 +60,7 @@ public class VendingMachineView {
 		int menuNo = sc.nextInt();
 		int purchaseSyncro = 0;
 
-		switch (choice) {
+		switch (menuNo) {
 		case 1 -> purchaseSyncro = 0 + (menuNo - 1); // 일반 0~2
 		case 2 -> purchaseSyncro = 3 + (menuNo - 1); // 신선 3~5
 		case 3 -> purchaseSyncro = 6 + (menuNo - 1); // 기타 6~8
@@ -82,25 +82,21 @@ public class VendingMachineView {
 	}
 
 	private void adminCheck() {
-
 	}
 
 	// Create
 	private void goodsSave() {
-
 	}
 
 	// update
 	private void goodsEdit() {
-
 	}
 
 	// delete
 	private void goodsDelete() {
-
 	}
 
-	public void findGoods(List<Goods> findItem, VendingService vs) {
+	private void findGoods(List<Goods> findItem, VendingService vs) {
 		System.out.println("상품 조회 서비스입니다.");
 		String typeVal;
 
