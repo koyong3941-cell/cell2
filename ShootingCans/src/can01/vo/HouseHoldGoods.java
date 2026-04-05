@@ -10,9 +10,9 @@ public class HouseHoldGoods extends Goods {
 	public HouseHoldGoods() {
 	} // 기본 생성자
 
-	public HouseHoldGoods(String category, String goodsName, int goodsPrice, int goodsLeftCount, boolean isEdible,
+	public HouseHoldGoods(int categoryNum, String category, String goodsName, int goodsPrice, int goodsLeftCount, boolean isEdible,
 			OffsetDateTime expireDate) { // 생성자
-		super(category, goodsName, goodsPrice, goodsLeftCount);
+		super(categoryNum, category, goodsName, goodsPrice, goodsLeftCount);
 		this.isEdible = isEdible;
 		this.expireDate = expireDate;
 	}

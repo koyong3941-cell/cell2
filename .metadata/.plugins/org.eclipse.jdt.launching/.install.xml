@@ -2,5 +2,8 @@
 <dirs>
     <entry loc="C:\Program Files\Amazon Corretto\jdk21.0.10_7" stamp="1773292862906"/>
     <entry loc="C:\Users\user1\Desktop\Devlopment\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.3.v20240426-1530\jre" stamp="1773293940160"/>
+    <entry loc="C:\Users\USER\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638\jre" stamp="1770511933299"/>
     <entry loc="C:\Users\user1\Desktop\Devlopment\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.3.v20240426-1530" stamp="1773293938324"/>
+    <entry loc="C:\Users\USER\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638" stamp="1770511933301"/>
+    <entry loc="C:\Program Files\Java\jdk-25.0.2" stamp="1770511377455"/>
 </dirs>

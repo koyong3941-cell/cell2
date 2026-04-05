@@ -1,7 +1,8 @@
 package can01.vo;
 
 public class Goods {
-	// 품명, 가격, 재고 수량, 할인여부
+	// 번호, 품명, 가격, 재고 수량, 할인여부
+	private int categoryNum;
 	private String goodsName; // 상품 이름
 	private int goodsPrice;  // 가격
 	private int goodsLeftCount; // 재고
@@ -11,7 +12,8 @@ public class Goods {
 	public Goods() {
 	}
 	
-	public Goods(String category, String goodsName, int goodsPrice, int goodsLeftCount) {
+	public Goods(int categoryNum, String category, String goodsName, int goodsPrice, int goodsLeftCount) {
+		this.categoryNum = categoryNum;
 		this.category = category;
 		this.goodsName = goodsName;
 		this.goodsPrice = goodsPrice;
@@ -57,6 +59,19 @@ public class Goods {
 			}
 			public void setGoodsPurchaseCount(int goodsPurchaseCount) {
 				this.goodsPurchaseCount = goodsPurchaseCount;
+			}
+
+			public int getCategoryNum() {
+				return categoryNum;
+			}
+
+			public void setCategoryNum(int categoryNum) {
+				this.categoryNum = categoryNum;
+			}
+
+			public void add(Goods goods) {
+
+				
 			}
 	
 	

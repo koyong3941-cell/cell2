@@ -8,8 +8,8 @@ public class FreshFood extends Goods {
 	public FreshFood() {
 	}
 
-	public FreshFood(String category, String goodsName, int goodsPrice, int goodsLeftCount, OffsetDateTime expireDate) {
-		super(category, goodsName, goodsPrice, goodsLeftCount);
+	public FreshFood(int categoryNum, String category, String goodsName, int goodsPrice, int goodsLeftCount, OffsetDateTime expireDate) {
+		super(categoryNum, category, goodsName, goodsPrice, goodsLeftCount);
 		this.expireDate = expireDate;
 	}
 
